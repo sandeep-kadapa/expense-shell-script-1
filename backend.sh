@@ -3,6 +3,12 @@
 source ./common.sh
 check_root
 
+# Setting up mysql root password
+
+echo "Please enter root password" &>>$LOGFILE
+
+read -p "Enter Password: " mysql_root_password
+
 dnf install nodejs -y &>>$LOGFILE
 
 if useradd expense || id "expense"
