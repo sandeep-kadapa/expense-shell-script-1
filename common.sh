@@ -13,6 +13,7 @@ G=$(echo -e "\e[32m")
 Y=$(echo -e "\e[33m")
 N=$(echo -e "\e[0m")
 
+mkdir -p /tmp/logs
 
 # Functions
 
