@@ -17,7 +17,6 @@ N=$(echo -e "\e[0m")
 # Functions
 
 error_handling () {
-
     if [ $1 -ne 0 ]
     then
         echo "$2 is $R Failed $N"
@@ -25,7 +24,6 @@ error_handling () {
     else
         echo "$2 is $G Succeed $N"
     fi
-
 }
 
 trap 'status=$? ; echo "error_handling $status $BASH_COMMAND failed at Line no $LINENO with status $status' ERR
@@ -33,7 +31,6 @@ trap 'status=$? ; echo "error_handling $status $BASH_COMMAND failed at Line no $
 #Checking Sudo access
 
 check_root () {
-
 if [ $USER -ne 0 ] &>>$LOGFILE
 then
     echo "Please run this script with root access"
@@ -41,5 +38,4 @@ then
 else
     echo "Script Running"
 fi
-
 }
